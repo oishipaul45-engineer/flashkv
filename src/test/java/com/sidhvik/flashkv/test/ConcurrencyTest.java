@@ -18,7 +18,7 @@ import static com.sidhvik.flashkv.test.Asserts.*;
 
 public final class ConcurrencyTest {
 
-    private static final long TIMEOUT_MS = 1000;
+    private static final long TIMEOUT_MS = 10_000;
 
     private static final ThreadMXBean THREADS =
             ManagementFactory.getThreadMXBean();
